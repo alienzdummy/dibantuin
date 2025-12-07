@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: dibantuin
+  description: Project Management
+  annotations:
+    github.com/project-slug: alienzdummy/dibantuin
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:guest
